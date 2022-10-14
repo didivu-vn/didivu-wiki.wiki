@@ -1,4 +1,4 @@
-Welcome to the divuPro-ApiDjangoBE wiki!
+Welcome to the divuPro wiki!
 
 Here is the document for this Project!
 
