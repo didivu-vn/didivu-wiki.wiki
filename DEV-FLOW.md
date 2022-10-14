@@ -20,7 +20,7 @@
 
 - OTHER\_{feature name}
 
-4/ Fetch and pull new code coding
+4/ Fetch and pull new code
 
 5/ Coding
 
