@@ -24,9 +24,11 @@
 
 5/ Coding
 
-6/ Push from local to Github -> your branch -> create a pull request to Pre-stagging
+6/ Merge your branch to `Pre-stagging` and test
 
-> request for review and merge
+7/ Push from local to Github -> your branch -> create a pull request to `Stagging`
+
+> request for review
 
 DEV JOB DONE HERE
 
