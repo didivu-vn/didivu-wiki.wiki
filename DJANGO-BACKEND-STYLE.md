@@ -2,7 +2,7 @@
 
 https://github.com/HackSoftware/Django-Styleguide#what-is-this
 
-# How to migrate from sqlite to posgress
+# How to migrate from sqlite to postgress
 
 https://sweetcode.io/django-postgresql-migration-from-sqlite/
 Just do it on local machine is ok, no need to access to server whatever
