@@ -15,6 +15,6 @@ To point it out, we have do do some analyze.
 If the bundle size, the main*.js file is bigger than 500kb, you are in hell.
 
 ## How to deal with it.
-[ ] add lazy load module
-[ ] add pre-load for lazy-load module
-[ ] add script to reduce style sheet that you are not actually using
+1. add lazy load module
+2. add pre-load for lazy-load module
+3. add script to reduce style sheet that you are not actually using
