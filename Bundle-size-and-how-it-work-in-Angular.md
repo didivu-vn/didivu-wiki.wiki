@@ -15,12 +15,6 @@ To point it out, we have do do some analyze.
 If the bundle size, the main*.js file is bigger than 500kb, you are in hell.
 
 ## How to deal with it.
-1. Check if your files gzipped?
-https://medium.com/angular-in-depth/optimize-angular-bundle-size-in-4-steps-4a3b3737bf45
-
-2. :) Take time and a lot of brain shell
-- create a proxy server
-- adding multi-repo for each page such as auth, my account, blog and home
-- adding SSO BE
-
-In short, I adding gzip to server.js file and it loads 5 time faster.
+[ ] add lazy load module
+[ ] add pre-load for lazy-load module
+[ ] add script to reduce style sheet that you are not actually using
